@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 
-import SideBar from "./assets/Components/Sidebar/Sidebar";
-import Header from "./assets/components/Header/Header";
+import SideBar from "./components/Sidebar/Sidebar";
+import Header from "./components/Header/Header";
 
 import Dashboard from "./Pages/Dashboard";
 import Journal from "./Pages/Journal";
